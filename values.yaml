@@ -211,7 +211,7 @@ insecure: false
 
 ingress:
   enabled: true
-  className: "nginx"
+  className: ""
   annotations: {}
   tls:
     enabled: true
