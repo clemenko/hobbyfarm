@@ -37,12 +37,13 @@ spec:
     #- path: https://releases.purestorage.com/flasharray/purity/6.9.2/purity_6.9.2_202510142333%2Baf11cde1386b.ppkg
     #- path: https://releases.purestorage.com/flasharray/purity/6.9.2/purity_6.9.2_202510142333%2Baf11cde1386b.ppkg.sha1
     #- path: https://raw.githubusercontent.com/PureStorage-OpenConnect/pure-fa-openmetrics-exporter/refs/heads/master/extra/grafana/grafana-purefa-flasharray-overview.json
-    - path: https://install.portworx.com/26.2.1/version?kbver=1.35.0
+    - path: https://install.portworx.com/26.3.1/version?kbver=1.37.4
       name: versions.yaml
-    - path: https://install.portworx.com/26.2?comp=pxoperator&oem=px-csi&kbver=1.35.0&ns=portworx
+    - path: https://install.portworx.com/26.3?comp=pxoperator&oem=px-csi&kbver=1.37.4&ns=portworx
       name: operator.yaml
     - path: https://raw.githubusercontent.com/clemenko/px-csi/refs/heads/main/StorageCluster_example.yaml
     - path: https://raw.githubusercontent.com/clemenko/px-csi/refs/heads/main/airgap_readme.md
+    - path: https://mirrors.portworx.com/packages/px-cli/latest/px-v2026.11.12.linux.amd64.tar.gz
 ---
 apiVersion: content.hauler.cattle.io/v1
 kind: Charts
@@ -66,7 +67,7 @@ spec:
 We need to add the images specifically.
 
 ```ctr:server
-for i in $(curl -s https://install.portworx.com/26.2.1/images); do echo "    - name: "$i >> /opt/hauler/demo_manifest.yaml ; done
+for i in $(curl -s https://install.portworx.com/26.3.1/images); do echo "    - name: "$i >> /opt/hauler/demo_manifest.yaml ; done
 ```
 
 Now let's sync all the bits down.

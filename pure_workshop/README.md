@@ -1,11 +1,11 @@
 
-# Kubernetes for Sales Engineers
+# Portworx-CSI Workshop
 
 ![products](https://raw.githubusercontent.com/clemenko/hobbyfarm/refs/heads/main/images/px-logos.png)
 
 Welcome, This is an workshop for RKE2/Rancher/Longhorn/Portworx-CSI.
 
-Overview slide deck : [slide_deck.pdf](https://github.com/clemenko/hobbyfarm/blob/main/pure_workshop/k8s_4_SEs.pdf)
+Overview slide deck : [slide_deck.pdf](https://github.com/clemenko/hobbyfarm/blob/main/pure_workshop/px-csi.pdf)
 
 ## **https://hobbyfarm.rfed.io**
 

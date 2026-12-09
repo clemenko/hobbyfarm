@@ -1,8 +1,8 @@
 categories: []
-description: K8s for SEs
+description: Portworx-CSI
 id: ""
 keepalive_duration: 120m
-name: K8s for SEs
+name: Portworx-CSI
 pause_duration: 2h
 pauseable: false
 steps: null
