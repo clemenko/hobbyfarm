@@ -9,7 +9,7 @@ Welcome to my workshop repository. All workshops use an opensource framework cal
 
 ## Scenarios
 
-- [Kubernetes ( K8S ) for Sales Engineers ( SEs )](https://github.com/clemenko/hobbyfarm/tree/main/pure_workshop)
+- [Pure - Portworx-CSI](https://github.com/clemenko/hobbyfarm/tree/main/pure_workshop)
 - [Rancher Products](https://github.com/clemenko/hobbyfarm/tree/main/rancher_workshop)
 
 ## Help: clemenko@gmail.com
